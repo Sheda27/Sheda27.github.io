@@ -1,0 +1,5 @@
+﻿Name,Cover Image,Date,Featured,GitHub,Live Link,My Role,Screenshots,Status,Summary,Tech Stack,Type
+Imdad,,,Yes,,,,,Draft,Multi-role e-commerce and logistics platform with a Flutter Web admin dashboard.,"Dart, Flutter","Admin Dashboard, Mobile App"
+CareHub,,,Yes,,,,,Draft,Clinic management system built with clean architecture and SQLite.,"Dart, Flutter, SQLite",Mobile App
+DAAR,,,Yes,,,"Sole developer (backend and frontend), plus strategy, design and documentation.",,Draft,"Real estate mobile platform for the Sudan market, from feasibility study and UX design to API/database design and Flutter implementation.","Dart, Flutter, NestJS, PostgreSQL, REST API","Backend / API, Documentation, Mobile App, UI/UX Design"
+Project Mentor,,,Yes,,,,,Draft,Developer mentorship-matching platform.,"Dart, Flutter",Mobile App
